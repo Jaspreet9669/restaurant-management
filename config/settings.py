@@ -12,7 +12,10 @@ SECRET_KEY = os.getenv(
     "django-insecure-dev-key-change-in-production",
 )
 DEBUG = os.getenv("DJANGO_DEBUG", "True").lower() in ("true", "1", "yes")
-ALLOWED_HOSTS = os.getenv("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1,testserver").split(",")
+ALLOWED_HOSTS = os.getenv(
+    "DJANGO_ALLOWED_HOSTS",
+    "localhost,127.0.0.1,testserver,restaurant-management-1zgd.onrender.com",
+).split(",")
 
 INSTALLED_APPS = [
     "django.contrib.admin",
